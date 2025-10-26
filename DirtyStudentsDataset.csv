@@ -1,0 +1,9 @@
+Name,Age,Gender,Maths,English,Science
+Amit,15.0,Male,90.0,80.0,85.0
+Riya,14.0,Female,85.0,,88.0
+Suresh,16.0,Male,,75.0,70.0
+Neha,,Female,70.0,65.0,
+Rahul,15.0,Male,65.0,60.0,60.0
+Priya,14.0,Female,100.0,200.0,95.0
+Amit,15.0,,90.0,80.0,85.0
+,,,,,

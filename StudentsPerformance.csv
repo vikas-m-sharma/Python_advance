@@ -1,0 +1,21 @@
+Student_ID,Name,Gender,Maths,Science,English,History,Geography,Parental_Education
+1,Aman,Male,85.0,80.0,78.0,82.0,79.0,Graduate
+2,Riya,Female,92.0,89.0,85.0,90.0,88.0,Postgraduate
+3,Vikas,Male,78.0,84.0,82.0,76.0,81.0,Graduate
+4,Kiran,Female,88.0,76.0,80.0,84.0,83.0,High School
+5,Neha,Female,95.0,92.0,91.0,94.0,90.0,Postgraduate
+6,Arjun,Male,67.0,70.0,72.0,69.0,71.0,High School
+7,Simran,Female,72.0,68.0,74.0,71.0,73.0,Graduate
+8,Rohit,Male,81.0,85.0,88.0,86.0,87.0,Graduate
+9,Priya,Female,90.0,94.0,93.0,92.0,95.0,Postgraduate
+10,Kabir,Male,84.0,82.0,83.0,81.0,80.0,Graduate
+11,Sneha,Female,76.0,79.0,77.0,74.0,75.0,High School
+12,Manish,Male,89.0,88.0,87.0,85.0,86.0,Graduate
+13,Ananya,Female,91.0,90.0,89.0,88.0,89.0,Postgraduate
+14,Rahul,Male,73.0,75.0,79.0,78.0,77.0,High School
+15,Meera,Female,87.0,86.0,84.0,83.0,82.0,Graduate
+16,Ishaan,Male,10.0,60.0,55.0,65.0,62.0,Graduate
+17,Divya,Female,94.0,,90.0,89.0,91.0,Postgraduate
+18,Sarthak,Male,,83.0,,87.0,85.0,High School
+19,Pooja,Female,82.0,91.0,86.0,,88.0,Graduate
+20,Aditya,Male,96.0,95.0,92.0,93.0,,Postgraduate
